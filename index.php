@@ -1,3 +1,8 @@
+<?php
+
+session_start();
+
+?>
 <!DOCTYPE html>
 <html>
 <head>
@@ -17,9 +22,13 @@
 </header>
 
 <main class="main cont">
-  <form action="dir.php" method="POST" class="form">
+  <form action="gateway.php" method="POST" class="form">
     <p>Введите фамилию и имя ученика, чтобы получить доступ к его результатам:</p>
-    <input name="nameSurname" required class="form-input"><br><br>
+    <input name="nameSurname" required value="<?= @$_SESSION['form_input'] ?>" class="form-input" style="margin-bottom: 1.5rem;">
+    <?php if (isset($_SESSION['form_err'])): ?>
+      <p class="form-err"><?= $_SESSION['form_err'] ?></p>
+      <?php unset($_SESSION['form_err']); unset($_SESSION['form_input']); ?>
+    <?php endif ?>
     <button type="submit" class="form-btn">Войти</button>
   </form>
 </main>
