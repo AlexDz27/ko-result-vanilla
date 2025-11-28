@@ -1,3 +1,8 @@
+<?php
+
+session_start();
+
+?>
 <!DOCTYPE html>
 <html>
 <head>
@@ -11,7 +16,7 @@
 </head>
 <body>
 <header class="header" style="margin-top: 3rem; margin-bottom: 4rem;">
-  <h2 style="text-decoration: underline;">Андреянцева Маргарита</h2>
+  <h2 style="text-decoration: underline;"><?= $_SESSION['nameSurname'] ?></h2>
 </header>
 
 <main class="main cont">
