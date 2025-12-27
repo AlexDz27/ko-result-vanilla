@@ -16,6 +16,12 @@
   left: -61px;
 }
 
+.app__title__what-is-it {
+  text-align: center;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
 .form {
   max-width: 700px;
   margin-left: auto;
@@ -56,4 +62,10 @@
   background-color: #de4e4ebf;
   color: white;
   padding: .5rem;
+}
+
+.hint {
+  font-size: .9rem;
+  font-style: italic;
+  color: #6c757d;
 }

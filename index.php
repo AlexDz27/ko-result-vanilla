@@ -12,13 +12,13 @@ session_start();
   <script src="assets/js/main.js" defer></script>
   <title>KIBERone Result</title>
 </head>
-<body>
+<body class="body">
 <header class="header" style="margin-bottom: 4rem;">
   <h1 class="main-title" style="text-align: center;">
     <img class="k1-icon main-title__icon" src="favicon.ico">
     KIBERone Result
   </h1>
-  <h3 style="text-align: center;">Сервис для загрузки/просмотра результатов работы ученика</h3>
+  <h3 class="app__title__what-is-it">Сервис для загрузки/просмотра результатов работы ученика</h3>
 </header>
 
 <main class="main cont">
@@ -32,5 +32,13 @@ session_start();
     <button type="submit" class="form-btn">Войти</button>
   </form>
 </main>
+
+<footer class="footer">
+  <section class="footer__help cont">
+    <p class="hint" style="text-align: center;">
+      Если у Вас возникли проблемы или вопросы, пишите на <a href="//t.me/rain_xxxx" target="_blank">этот Телеграм</a> – Алексей Владимирович (учитель)
+    </p>
+  </section>
+</footer>
 </body>
 </html>
